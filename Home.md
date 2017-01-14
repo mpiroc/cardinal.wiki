@@ -1,0 +1,16 @@
+Welcome to the Cardinal wiki!
+
+# Useful links:
+
+## Public
+* Project Management: [Cardinal on Trello](https://trello.com/b/WquWKFsi)
+* Continuous Integration and Continuous Delivery: [Cardinal on Travis CI](https://travis-ci.org/mpiroc/cardinal)
+* Spaced repetition algorithm: [SuperMemo 2 algorithm](https://www.supermemo.com/english/ol/sm2.htm)
+* Chat: TODO: Create Slack channel
+
+## Private
+
+These are the services that I use to host cardinal. If you're interested in hosting your own instance of Cardinal, this is a good place to start.
+
+* Database: [Firebase](https://firebase.google.com/)
+* Hosting: [Amazon Web Services](https://aws.amazon.com/). I host cardinal as a static website using [S3](https://aws.amazon.com/s3/) for storage, [CloudFront](https://aws.amazon.com/cloudfront/) for CDN, and [Route 53](https://aws.amazon.com/route53/) for DNS
