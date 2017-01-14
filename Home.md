@@ -2,7 +2,7 @@
 
 ## Public
 * Project Management: [Cardinal on Trello](https://trello.com/b/WquWKFsi)
-* Continuous Integration and Continuous Delivery: [Cardinal on Travis CI](https://travis-ci.org/mpiroc/cardinal)
+* Continuous Integration/Delivery/Deployment: [Cardinal on Travis CI](https://travis-ci.org/mpiroc/cardinal)
 * Chat: [Cardinal on Slack](https://cardinal-srs.slack.com/)
 * Spaced repetition algorithm: [SuperMemo 2 algorithm](https://www.supermemo.com/english/ol/sm2.htm)
 
