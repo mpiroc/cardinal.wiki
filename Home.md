@@ -31,7 +31,7 @@ All of Cardinal's logic is in the client, and it uses Google Firebase for the ba
 ## Public
 * Project Management: [Cardinal on Trello](https://trello.com/b/WquWKFsi)
 * Continuous Integration/Delivery/Deployment: [Cardinal on Travis CI](https://travis-ci.org/mpiroc/cardinal)
-* Chat: [Cardinal on Slack](https://cardinal-srs.slack.com/). DM @mpiroc on twitter for access.
+* Chat: [Cardinal on Slack](https://cardinal-srs.slack.com/). DM [@mpiroc](https://twitter.com/mpiroc) on twitter for access.
 * Spaced repetition algorithm: [SuperMemo 2 algorithm](https://www.supermemo.com/english/ol/sm2.htm)
 
 ## Private
